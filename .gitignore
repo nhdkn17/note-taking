@@ -1,0 +1,40 @@
+# IDE
+.idea/
+*.iml
+*.iws
+.vscode/
+.settings/
+
+# Build
+target/
+build/
+out/
+bin/
+dist/
+*.jar
+*.war
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
+.metadata/
+
+# Environment
+.env
+*.properties
+
+# Gradle (nếu dùng)
+.gradle/
+
+# Maven (nếu dùng)
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
