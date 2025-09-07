@@ -11,8 +11,19 @@ module com.notetaking {
     requires eu.hansolo.tilesfx;
     requires com.almasb.fxgl.all;
 
+    requires org.mongodb.driver.sync.client;
+    requires org.mongodb.driver.core;
+    requires org.mongodb.bson;
+
     opens com.notetaking to javafx.fxml;
+    opens com.notetaking.controller to javafx.fxml;
+    opens com.notetaking.model to javafx.fxml;
+    opens com.notetaking.dao to javafx.fxml;
+    opens com.notetaking.util to javafx.fxml;
+
     exports com.notetaking;
     exports com.notetaking.controller;
-    opens com.notetaking.controller to javafx.fxml;
+    exports com.notetaking.dao;
+    exports com.notetaking.model;
+    exports com.notetaking.util;
 }

@@ -1,0 +1,43 @@
+.menu {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 4;
+    -fx-cursor: hand;
+}
+
+.menu:hover {
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+}
+
+.menu:pressed {
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.fab {
+    -fx-background-radius: 50%;
+    -fx-background-color: #91f788;
+    -fx-cursor: hand;
+    -fx-padding: 0;
+    -fx-min-width: 50px;
+    -fx-min-height: 50px;
+    -fx-max-width: 50px;
+    -fx-max-height: 50px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 6, 0.5, 0, 2);
+}
+
+.fab:hover {
+    -fx-background-color: #58e8af;
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+}
+
+.fab:pressed {
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.noteList {
+    -fx-padding: 8;
+}
